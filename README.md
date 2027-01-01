@@ -2,7 +2,7 @@
 
 Customers, savings and current accounts, and a running ledger of deposits and withdrawals.
 
-**Live demo:** https://bank-management-system.onrender.com
+**Live demo:** https://bank-management-system-6ope.onrender.com
 **Repository:** https://github.com/anandgombo/bank-management-system
 
 ## Demo login
@@ -58,7 +58,7 @@ collects static files, migrates and seeds the demo data. The start command runs 
 `$PORT`. Health check: `/healthz/`.
 
 Environment variables (set at service creation): `DEBUG=False`, `SECRET_KEY` (random),
-`ALLOWED_HOSTS` (bank-management-system.onrender.com), `PYTHON_VERSION=3.12.10`.
+`ALLOWED_HOSTS` (.onrender.com), `PYTHON_VERSION=3.12.10`.
 
 ## Project structure
 
